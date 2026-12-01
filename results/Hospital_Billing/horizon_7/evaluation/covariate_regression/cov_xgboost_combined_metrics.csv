@@ -1,0 +1,2 @@
+dataset,horizon,model,all_points_mae,all_points_rmse,last_point_mae,last_point_rmse,timestamp
+Hospital_Billing,7,covariate_regression_cov_xgboost,2.243433468083733,2.5728210718805857,2.3987732777949966,6.9370628536545595,2026-12-01 13:00:32
