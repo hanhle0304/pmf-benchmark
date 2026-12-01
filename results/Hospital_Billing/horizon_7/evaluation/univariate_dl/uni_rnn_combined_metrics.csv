@@ -1,0 +1,2 @@
+dataset,horizon,model,all_points_mae,all_points_rmse,last_point_mae,last_point_rmse,timestamp
+Hospital_Billing,7,univariate_dl_uni_rnn,2.0351841,2.3348925,2.2448978,6.645353,2026-11-30 06:11:41
